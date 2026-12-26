@@ -1,0 +1,10 @@
+/target/
+/test-output/
+/screenshots/
+/src/main/resources/config.properties
+/Git_Day_1_Notes_and_Tasks_*.docx
+/.classpath
+/.project
+/.settings/
+*.log
+*.class
