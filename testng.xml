@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="TestNG and Cucumber Practice Suite" verbose="1">
+    <test name="All Practice Tasks">
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="com.cgt.testng.Task1LaunchChromeTest"/>
+            <class name="com.cgt.testng.Task2TitleValidationTest"/>
+            <class name="com.cgt.testng.Task3LoginTest"/>
+            <class name="com.cgt.testng.Task4MultipleTests"/>
+            <class name="com.cgt.testng.Task5PriorityTest"/>
+            <class name="com.cgt.testng.Task6AssertionsTest"/>
+            <class name="com.cgt.testng.Task7DataProviderTest"/>
+            <class name="com.cgt.testng.Task8GroupsTest"/>
+            <class name="com.cgt.testng.Task9ParametersTest"/>
+            <class name="com.cgt.testng.Task10MiniFrameworkTest"/>
+        </classes>
+    </test>
+
+    <test name="Cucumber Smoke Scenarios">
+        <classes>
+            <class name="com.cgt.cucumber.runners.CucumberSmokeRunner"/>
+        </classes>
+    </test>
+
+    <test name="Cucumber Regression Scenarios">
+        <classes>
+            <class name="com.cgt.cucumber.runners.CucumberRegressionRunner"/>
+        </classes>
+    </test>
+
+    <test name="Smoke Group Only">
+        <groups>
+            <run>
+                <include name="smoke"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.cgt.testng.Task8GroupsTest"/>
+        </classes>
+    </test>
+</suite>
